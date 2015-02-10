@@ -48,7 +48,7 @@
 ||
 |**Other**      |            |            |                        |             |             |
 |   motors      | nema 17    |      5     |                        | Kysan       |    $80      |
-|   electronics | rumba      |      1     |                        |RepRapDiscount|   $159     |
+|   electronics | rumba      |      1     |                        |RepRap Discount|   $159     |
 |   power supply| 24v 15A    |      1     |                        | amazon      |    $25      |
 |   hotend      | e3d V6     |      1     |                        | filastruder |    $80      |
 |   MDF sheet   | 1/4"x39x24 |      1     |                        |hardware store|   $6       |
