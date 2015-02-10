@@ -26,10 +26,12 @@
 |               |   342mm    |            |                        |             |   $16.88    |
 |               |   318mm    |            |                        |             |   $16.88    |
 ||
-|**Bearings** lm8uu| linear  |     10     | X, Y and Z axes        | AliExpress  |    $6.00    |
+|**Bearings**|
+|          lm8uu| linear  |     10     | X, Y and Z axes        | AliExpress  |    $6.00    |
 |         605zz | roller     |      7     | idlers, spool rollers  |             |    $2.94    |
-|               |            |            |                        |             |             |
-|               |            |            |                        |             |             |
+||
+|**Other**      |            |            |                        |             |             |
+|   motors      |  nema 17   |            |                        |             |             |
 |               |            |            |                        |             |             |
 |               |            |            |                        |             |             |
 |               |            |            |                        |             |             |
