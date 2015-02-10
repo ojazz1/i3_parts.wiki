@@ -1,16 +1,16 @@
-| Part          |Size           | Length     | Quantity   |  Description | Source      | Approx Cost |
+| *Part*        |*Size*         |*Length*    |*Quantity*  | *Description*|*Source*     |*Approx Cost*|
 |---------------|---------------|------------|------------|--------------|-------------|-------------|
 | Screws        | 6-32          |   1/2"     |      7     | Y motor, hotend, PS switch | McMaster | $0.85|
-|               |               |   3/4"     |     50     | frame        |             |  $9.80      |
-|               |               |   1 1/4"   |     7      | X car, ext. clamp |             |     $2.11        |
-|               |               |   1 3/4"   |     8      | X ends       |             |  $4.95      |
-|               |               |            |            |              |             |             |
-|               |               |            |            |              |             |             |
-|               |               |            |            |              |             |             |
-|               |               |            |            |              |             |             |
-|               |               |            |            |              |             |             |
-|               |               |            |            |              |             |             |
-|               |               |            |            |              |             |             |
+| All button head|               |   3/4"     |     50     | frame        |             |  $9.80      |
+| except the M4 |               |   1 1/4"   |      7     | X car, ext. clamp |             |     $2.11        |
+|               |               |   1 3/4"   |      8     | X ends       |             |  $4.95      |
+|               | m3            |   10mm     |     30     | motors, z clamp, endstops |            |   $1.28       |
+|               |               |   20mm     |     15     | lcd, electronics, ext, endstops |             |     $1.28      |
+|               | m4            |   18mm     |      3     | PS mount     |             |   $.33      |
+|               | m5            |   30mm     |      6     | idlers, spool|             |   $.74      |
+|               |               |   14mm     |      1     | ext. idler   |             |   $.12      |
+|---------------|---------------|------------|------------|--------------|-------------|-------------|
+| *Nuts*          |               |            |            |              |             |             |
 |               |               |            |            |              |             |             |
 |               |               |            |            |              |             |             |
 |               |               |            |            |              |             |             |
