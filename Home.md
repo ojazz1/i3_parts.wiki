@@ -4,7 +4,8 @@ The primary purpose of this wiki is to host the build manual for the Graber Prus
 
 1. [[BOM]]
 2. [[Building the FRAME]]
-3. [[Electronics - Rumba and Power Supply]]
-4. [[Electronics - Motors]]
-5. [[Electronics - heated bed]]
-6. [[Electronics - Endstops]]
+3. [[Electronics/Rumba and Power Supply]]
+4. [[Electronics/Endstops]]
+5. [[Electronics/heated bed]]
+6. [[Electronics/extruder]]
+7. [[Uploading Firmware]]
