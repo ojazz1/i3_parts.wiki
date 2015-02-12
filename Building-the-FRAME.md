@@ -20,6 +20,9 @@ The frame goes together much like a puzzle; if you assemble it out-of-order, it 
 1. Twist motor cables
 
 2. Attach Y motor to Y motor mount, build Y Idler
+![](https://github.com/github/i3_parts/bg6_pics/IMG_1904.JPG)
+![](https://github.com/github/i3_parts/bg6_pics/IMG_1907.JPG)
+![](https://github.com/github/i3_parts/bg6_pics/IMG_1911.JPG)
 
 3. Attach Y axis motor mount and ilder mounts to the base.
 
