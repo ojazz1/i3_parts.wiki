@@ -18,17 +18,24 @@ The frame goes together much like a puzzle; if you assemble it out-of-order, it 
 
 ## Assembly
 1. Twist motor cables
+`I didn't have motors when I started the frame, but adding them early speeds things up - it's easier to attach them without the rest of the frame in place!
 
-2. Attach Y motor to Y motor mount, build Y Idler
+Paul`
+
+2. Attach Y axis motor mount and Idler to the base using 3/4" and 1/2" 6-32 screws.  All screws for the frame are 6-32 unless otherwise specified.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1904.JPG)
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1907.JPG)
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1911.JPG)
 
-3. Attach Y axis motor mount and ilder mounts to the base.
+3. Build the idler:
+![The sequence is M5x30mm, washer, mount, washer, 605rs bearing, washer, mount, washer, m5 nut](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2025.JPG)
 
 4. Attach side plates to base - note that electronics (many holes) are on the left, power supply (three holes) are on the right.
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1915.JPG)
 
-5. Attach front and rear base plate.
+5. Attach front and rear base plate, including the Y rod clamps loosely.
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1919.JPG)
+![It's very important that the nut not block the U-channel.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1921.JPG)
 
 6. Attach Z motors to Z motor mounts
 
