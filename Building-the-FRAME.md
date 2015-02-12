@@ -18,9 +18,11 @@ The frame goes together much like a puzzle; if you assemble it out-of-order, it 
 
 ## Assembly
 1. Twist motor cables
-`I didn't have motors when I started the frame, but adding them early speeds things up - it's easier to attach them without the rest of the frame in place!
+<pre>
+I didn't have motors when I started the frame, but adding them early speeds things up - it's easier to attach them without the rest of the frame in place!
 
-Paul`
+Paul
+</pre>
 
 2. Attach Y axis motor mount and Idler to the base using 3/4" and 1/2" 6-32 screws.  All screws for the frame are 6-32 unless otherwise specified.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1904.JPG)
