@@ -1,7 +1,7 @@
 The frame goes together much like a puzzle; if you assemble it out-of-order, it can be easily stepped back and corrected.
 
 ## Tools you will need:
-* Ball-end Hex keys, 2, 2.5 and 3mm.  I recommend T-handle for comfort, but they're not necessary.
+* Ball-end Hex key, 2mm.  I recommend T-handle for comfort, but they're not necessary.
 * Small crescent wrench, or just a pair of pliers.
 * Flush cutters to trim zip ties
 * Tweezers - I like offset tweezers, and you'll use 'em when running the printer too, although probably not strictly necessary.
