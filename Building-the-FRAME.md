@@ -1,11 +1,14 @@
 The frame goes together much like a puzzle; if you assemble it out-of-order, it can be easily stepped back and corrected.
 
 ## Tools you will need:
-* Ball-end Hex key
+* Ball-end Hex keys, 2, 2.5 and 3mm.  I recommend T-handle for comfort, but they're not necessary.
+* Small crescent wrench, or just a pair of pliers.
+* Flush cutters to trim zip ties
+* Tweezers - I like offset tweezers, and you'll use 'em when running the printer too, although probably not strictly necessary.
 
 ## Parts you will need:
 * Lasercut Frame
-* All screws
+* All screws.  Well, like, 90% of them.
 * All nuts
 * All bearings
 * Threaded Rods
@@ -14,7 +17,7 @@ The frame goes together much like a puzzle; if you assemble it out-of-order, it 
 * 605ZZ bearings
 * GT2 Belts & pulleys (from electronics kit)
 * Zip Ties
-* Z clamps
+* 4 printed Z clamps
 
 ## Assembly
 1. Twist motor cables
