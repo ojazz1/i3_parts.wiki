@@ -1,8 +1,10 @@
 # List of all tools used, in all assembly steps.
 ## Interspersed with my thoughts on tools.
 
-### Ball-end Hex keys, 2mm & 3mm.  I recommend T-handle for comfort, but they're not necessary.
-I went with medium-quality Allen brand from Amazon.
+### Ball-end Hex keys, 2mm & 3mm.
+I recommend T-handle for comfort, but they're not necessary.
+I went with medium-quality brand orded from Amazon, but most hardware stores will carry one set of ball-end hexes.  Make sure the smallest one is 2mm, it's the size we'll use most, to put the entire frame together.
+The 6-32 Button heads are actually 5/64, which is 1.98mm :-)
 
 ### Small crescent wrench
 Used to set the locknuts; a 5/16ths wrench works as well.
