@@ -27,3 +27,8 @@ Probably not strictly necessary, but if you have them you'll use them.  I like o
 ### Soldering Iron
 Only needed for a few parts, the cheap-o ones will do fine... but I recommend spending around $100 to own a name-brand iron with a digital temperature readout.  That way you'll be ready to do electronics part soldering, and it definitely won't melt or catch fire.  Yeah, cheap soldering irons melt.
 [Nice Hakko iron](http://www.amazon.com/Hakko-FX888D-23BY-Digital-Soldering-FX-888D/dp/B00ANZRT4M/ref=sr_1_1?ie=UTF8&qid=1423837157&sr=8-1&keywords=soldering+iron)
+
+###Palette Knife
+Not a real knife.
+Used to get prints off your print bed - not needed for assembly.  Obtain online, or at any craft/hobby store.
+[palette knife](http://www.michaels.com/artists-loft-palette-knife-3.5in/10192195.html?cm_mmc=Sq1_Search-_-GooglePLA-_-Artists%20Loft-_-Artist%27s%20Loft%20Palette%20Knife,%203%201/2%22&utm_source=GooglePLA&utm_medium=cpc&utm_campaign=Artists%20Loft&utm_term=Artist%27s%20Loft%20Palette%20Knife,%203%201/2%22&utm_content=10192195&srccode=cii_17588969&cpncode=45-31843920-2)
