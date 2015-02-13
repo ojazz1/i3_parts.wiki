@@ -25,7 +25,6 @@ The frame goes together much like a puzzle; if you assemble it out-of-order, it 
 I didn't have motors when I started the frame, but adding them early speeds things up.
 It's easier to attach them without the rest of the frame in place!
 This is a great place for y'all to take some pictures and update the instructions...
-
 Paul
 </pre>
 
@@ -48,7 +47,6 @@ Paul
 <pre>
 Again, no motors.
 You can attach them later, it's just more annoying.
-
 Paul
 </pre>
 
@@ -70,7 +68,6 @@ Paul
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2135.JPG)
 <pre>
 Better Picture needed!
-
 There's one LM8UU on the LEFT of the printer near the electronics, and TWO on the RIGHT.
 The rods drop into their slots (you may need to loosen the rod clamps).
 They are held on with 4 zip ties wrapping around the rod.
@@ -82,10 +79,8 @@ Last step is tightening the screws on the clamps.
 ![The two clamp pieces go in the middle.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1933.JPG)
 <pre>
 Need better pictures!
-
-Using a zip tie, clamp the belt to itself .0
+Using a zip tie, clamp the belt to itself.
 </pre>
-
 
 13. Build X motor mount
 
