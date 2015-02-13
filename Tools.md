@@ -1,6 +1,10 @@
 # List of all tools used, in all assembly steps.
 Interspersed with my thoughts on tools.
 
+##REQUIRED
+hex keys, wrench and pliers will get you through the build.
+The rest of the tools are used sporadically enough that they can be shared/borrowed.
+
 ### Ball-end Hex keys, 2mm & 3mm at minimum.
 I recommend T-handle for comfort, but they're not necessary.
 I went with medium-quality brand orded from Amazon, but most hardware stores will carry one set of ball-end hexes.  Make sure the smallest one is 2mm, it's the size we'll use most, to put the entire frame together.
@@ -13,7 +17,7 @@ Used to set the locknuts; a 5/16ths wrench works as well.
 With good teeth.  Used to tighten zip ties, and to set the hard-to-reach locknuts
 
 ### Flush cutters to trim zip ties
-Makes 'em look nice, and flush cutters are pretty much required for doing through-hole soldering.  I got some nice ones from SparkFun.
+Makes 'em look nice, and flush cutters are pretty much required for doing through-hole soldering.  I got some nice ones from SparkFun.[flush cutters](https://www.sparkfun.com/products/11952)
 
 ### Small flathead screwdriver
 Used to tighten the wires into your electronics.
