@@ -26,3 +26,4 @@ Probably not strictly necessary, but if you have them you'll use them.  I like o
 
 ### Soldering Iron
 Only needed for a few parts, the cheap-o ones will do fine... but I recommend spending around $100 to own a name-brand iron with a digital temperature readout.  That way you'll be ready to do electronics part soldering, and it definitely won't melt or catch fire.  Yeah, cheap soldering irons melt.
+[Nice Hakko iron](http://www.amazon.com/Hakko-FX888D-23BY-Digital-Soldering-FX-888D/dp/B00ANZRT4M/ref=sr_1_1?ie=UTF8&qid=1423837157&sr=8-1&keywords=soldering+iron)
