@@ -82,14 +82,52 @@ Need better pictures!
 Using a zip tie, clamp the belt to itself.
 </pre>
 
-13. Build X motor mount
+13. Build X Idler
+![All the parts!](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2007.JPG)
+![The left part goes on top of the middle part.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2008.JPG)
+![Don't forget the bearings!](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2010.JPG)
+![Don't tighten the screws all the way!  Also, I think we'll do the main screws differently.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2012.JPG)
+![Idler Assembly: M5x30mm screw, washer, front mdf, washer, nut, middle mdf, washer, 605rs bearing](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2017.JPG)
+![The captive nut!  One of the nut traps is smaller than the other - use whichever fits your nut best.  Note: if you're at this step, the other one is underneath this one... you'll have to dismantle to swap.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2020.JPG)
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2021.JPG)
 
-14. Build X Idler
+14. Build X motor mount
+![All the parts](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1945.JPG)
+![It's a puzzle.  Note that there are two LM8UU bearings in there.  Also, planning to do the screws differently.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2001.JPG)
+![The captive nut!  One of the nut traps is smaller than the other - use whichever fits your nut best.  Note: if you're at this step, the other one is underneath this one... you'll have to dismantle to swap.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2002.JPG)
+![Clamp the nut in place - using a 3/4" screw, and some extra washers - there's no clearance.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2006.JPG)
 
-15. Insert X smooth rods - put the LM8UU bearings on first!
+15. Insert X smooth rods into X motor and idler - put the LM8UU bearings on first!
+<pre>
+Picture needed!
+Two LM8UU on the top rail, two on the bottom.
+</pre>
 
-16. Insert Z smooth rods through X ends
+16. Build X carriage, attach X belt, attach induction mount, attach extruder mount
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2058.JPG)
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2065.JPG)
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2059.JPG)
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2061.JPG)
 
-17. Build X carriage, attach X belt
+17. Insert Z smooth rods through X ends
+<pre>
+The X smooth rods should be free to slide a little bit.
+The first Z rod must be inserted through the TOP of the printer, then GENTLY through the two LM8UUs in the X Idler, and finally into the waiting hole above the Z motor.
+Next insert the other Z smooth rod, making sure to GENTLY line up the LM8UUs and slide the rod through.
+</pre>
+![Clamp the Z rod in place.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2079.JPG)
 
 18. Attach Z threaded rods
+<pre>
+Screw the rods in from the top, until the X ends are supported by them.
+The rods should be resting on top of the motor shaft.
+Next use the 4 z couplers - two per side - to clamp the threaded rod to
+the motor.
+</pre>
+
+19.  All done for now!
+<pre>
+At this point, your fame is complete, including your X, Y and Z axes of motion.
+Congratulations!  You have a very accurate cartesian robot, although it
+sadly lacks a brain.  We'll add one soon!
+</pre>
