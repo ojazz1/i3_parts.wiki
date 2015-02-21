@@ -34,14 +34,16 @@ Paul
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1911.JPG)
 
 3. Build the idler:
-![The sequence is M5x30mm, washer, mount, washer, 605rs bearing, washer, mount, washer, m5 nut](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2025.JPG)
+The sequence is M5x30mm, washer, mount, washer, 605rs bearing, washer, mount, washer, m5 nut
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2025.JPG)
 
 4. Attach side plates to base - note that electronics (many holes) are on the left, power supply (three holes) are on the right.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1915.JPG)
 
 5. Attach front and rear base plate, including the Y rod clamps loosely.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1919.JPG)
-![It's very important that the nut not block the U-channel.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1921.JPG)
+It's very important that the nut not block the U-channel.
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1921.JPG)
 
 6. Attach Z motors to Z motor mounts
 <pre>
@@ -51,17 +53,20 @@ Paul
 </pre>
 
 7. Attach Z motor mounts to top frame
-![Screw the motor mounts together first!  Also, note that the 8mm holes are on the OUTSIDES of the printer.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1927.JPG)
+Screw the motor mounts together first!  Also, note that the 8mm holes are on the OUTSIDES of the printer.
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1927.JPG)
 
 8. Attach top frame to base
-![Slide the top frame into the notch at an angle, and rotate it up and on.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1932.JPG)
+Slide the top frame into the notch at an angle, and rotate it up and on.
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1932.JPG)
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1933.JPG)
 
 9. Mount upper brace to frame
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1934.JPG)
 
 10. Construct LCD mount and attach to upper brace
-![Note that the SD card engraving faces out, and is on the opposite side from the three large holes.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1940.JPG)
+Note that the SD card engraving faces out, and is on the opposite side from the three large holes.
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1940.JPG)
 ![Attach it up top.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1942.JPG)
 
 11. Attach Y smooth rods - put the LM8UU bearings on first!
