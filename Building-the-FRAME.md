@@ -76,11 +76,12 @@ Last step is tightening the screws on the clamps.
 </pre>
 
 12. Build Y bed, attach Y belt
-![The two clamp pieces go in the middle.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1933.JPG)
-<pre>
-Need better pictures!
-Using a zip tie, clamp the belt to itself.
-</pre>
+!The two clamp pieces go in the middle.[](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1933.JPG)
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_20150221_105921.JPG)!
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_20150221_105925.JPG)!
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_20150221_105932.JPG)!
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_20150221_110021.JPG)!
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_20150221_110027.JPG)!
 
 13. Build X Idler
 ![All the parts!](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2007.JPG)
