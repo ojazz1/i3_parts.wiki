@@ -76,7 +76,7 @@ Last step is tightening the screws on the clamps.
 </pre>
 
 12. Build Y bed, attach Y belt
-!The two clamp pieces go in the middle.[](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1933.JPG)
+!The two clamp pieces go in the middle.[](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1933.JPG)!
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_20150221_105921.JPG)!
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_20150221_105925.JPG)!
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_20150221_105932.JPG)!
