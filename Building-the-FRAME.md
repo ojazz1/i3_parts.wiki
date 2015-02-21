@@ -28,7 +28,7 @@ This is a great place for y'all to take some pictures and update the instruction
 Paul
 </pre>
 
-2. Attach Y axis motor mount and Idler to the base using 3/4" and 1/2" 6-32 screws.  All screws for the frame are 6-32 unless otherwise specified.
+2. Attach Y axis motor mount and Idler to the base using 3/4" and 1/2" 6-32 screws. [from TScott: Use the 3/4" - the 1/2" isn't long enough.] All screws for the frame are 6-32 unless otherwise specified.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1904.JPG)
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1907.JPG)
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1911.JPG)
