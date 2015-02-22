@@ -11,6 +11,8 @@
 |           m5  |    30mm    |      6     | idlers, spool          |             |   $.74      |
 |               |    14mm    |      1     | ext. idler             |             |   $.12      |
 |*All screws should be button head, except the M4*|
+|![6-32 Screws](https://drive.google.com/file/d/0Bw2Qn_hUac_obFNTZUFQcXFkcGM/view?usp=sharing)|
+|![Metric Screws](https://drive.google.com/file/d/0Bw2Qn_hUac_odE5jSEF1V1VweWM/view?usp=sharing)|
 |**Nuts**|
 |         6-32  | square     |     58     | frame                  |             |   $.95      |
 |               | thin nylock|     14     | X axis                 |             |   $.37      |
@@ -20,6 +22,7 @@
 |**Washers**|
 |           6-32| flat       |    100     | frame, m3 & m4 as well |             |   $1.35     |
 |           m5  | flat       |      6     | idlers                 |             |    $.13     |
+|![Nuts and Washers](https://drive.google.com/file/d/0Bw2Qn_hUac_oZVBuc1BzSDlCX0E/view?usp=sharing)|
 ||
 |**Wire**|
 |16 gauge power wire| 2 conductor| 5'| PS to electronics, heatbed |     |   $3.45     |
