@@ -37,7 +37,7 @@ Use 1/2" 6-32 screws, washer, and square nut to fasten the Y-axis motor mount to
 3. Build the idler:
 The sequence is M5x30mm, washer, mount, washer, 605rs bearing, washer, mount, washer, m5 nut
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2025.JPG)
-View of fastenings for Idler Mount from underside of base.
+AFTER assembling the idler, mount the two idler plates to the base.  Note that the locking nubs protrude off the front of the base plate - they'll interface with the front plate later.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1907.JPG)
 
 
@@ -46,9 +46,9 @@ View of fastenings for Idler Mount from underside of base.
 Make sure the edge of the side plate aligns with the edge of the base plate.
 PHOTOS here.
 
-5. Attach the Y motor to the Y Motor Mount at the back side of the base. The spindle should point to the left, and the wires should face the front base plate, as shown.
+5. Attach the Y motor to the Y Motor Mount at the back side of the base. The shaft should be aligned with the idler bearing on the opposite side, down the center line of the printer, wires to the front.
 PHOTOS HERE.
-Attach front and rear base plates, including the Y rod clamps loosely.
+Attach front and rear base plates, including the Y rod clamps (loosely).  You should not use washers on the nuts - they'll stay in place better without.  In general, no washers on nuts, only on the screw end.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1919.JPG)
 It's very important that the nut does not block the U-channel.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1921.JPG)
