@@ -28,14 +28,16 @@ This is a great place for y'all to take some pictures and update the instruction
 Paul
 </pre>
 
-2. Attach Y axis motor mount and Idler to the base using 3/4" and 1/2" 6-32 screws. [from TScott: Use the 3/4" - the 1/2" isn't long enough.] All screws for the frame are 6-32 unless otherwise specified.
+2. Attach Y axis motor mount (the small piece with the circular cutout) and one Idler mount to the base using 3/4" and 1/2" 6-32 screws. All screws for the frame are 6-32 unless otherwise specified.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1904.JPG)
-![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1907.JPG)
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1911.JPG)
 
 3. Build the idler:
 The sequence is M5x30mm, washer, mount, washer, 605rs bearing, washer, mount, washer, m5 nut
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2025.JPG)
+View of fastenings for Idler Mount from underside of base.
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1907.JPG)
+
 
 4. Attach side plates to base - note that electronics (many holes) are on the left, power supply (three holes) are on the right.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1915.JPG)
