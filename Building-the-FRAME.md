@@ -41,22 +41,29 @@ View of fastenings for Idler Mount from underside of base.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1907.JPG)
 
 
-4. Attach side plates to base - note that electronics (many holes) are on the left, power supply (three holes) are on the right.
+4. Attach side plates to base - note that electronics (many holes) are on the left of the motor mount, and the power supply (three holes) are on the right.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1915.JPG)
+Make sure the edge of the side plate aligns with the edge of the base plate.
+PHOTOS here.
 
-5. Attach front and rear base plate, including the Y rod clamps loosely.
+5. Attach the Y motor to the Y Motor Mount at the back side of the base. The spindle should point to the left, and the wires should face the front base plate, as shown.
+PHOTOS HERE.
+Attach front and rear base plates, including the Y rod clamps loosely.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1919.JPG)
-It's very important that the nut not block the U-channel.
+It's very important that the nut does not block the U-channel.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1921.JPG)
 
-6. Attach Z motors to Z motor mounts
+6. Attach Z motors to Z motor mounts using m3 10mm screws and washers. 
+PHOTO
+Make sure the wire is positioned as shown below, so they can be threaded through the oblong hole at the foot of the top frame.
+PHOTO
 <pre>
 Again, no motors.
 You can attach them later, it's just more annoying.
 Paul
 </pre>
 
-7. Attach Z motor mounts to top frame
+7. Attach Z motor mounts to top frame, making sure the NovaLab logo faces upward.
 Screw the motor mounts together first!  Also, note that the 8mm holes are on the OUTSIDES of the printer.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1927.JPG)
 
