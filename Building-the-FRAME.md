@@ -78,7 +78,7 @@ Slide the top frame into the notch at an angle, and rotate it up and on.
 10. Construct LCD mount and attach to upper brace
 Note that the SD card engraving faces out, and is on the opposite side from the three large holes.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1940.JPG)
-![Attach it up top.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1942.JPG)
+Attach it up top.![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1942.JPG)
 
 11. Attach Y smooth rods - put the LM8UU bearings on first!
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2135.JPG)
@@ -101,19 +101,29 @@ The two clamp pieces go in the middle.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_20150221_110027.jpg)
 
 13. Build X Idler
-![All the parts!](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2007.JPG)
-![The left part goes on top of the middle part.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2008.JPG)
-![Don't forget the bearings!](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2010.JPG)
-![Don't tighten the screws all the way!  Also, I think we'll do the main screws differently.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2012.JPG)
-![Idler Assembly: M5x30mm screw, washer, front mdf, washer, nut, middle mdf, washer, 605rs bearing](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2017.JPG)
-![The captive nut!  One of the nut traps is smaller than the other - use whichever fits your nut best.  Note: if you're at this step, the other one is underneath this one... you'll have to dismantle to swap.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2020.JPG)
+All the parts!
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2007.JPG)
+The left part goes on top of the middle part.
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2008.JPG)
+Don't forget the bearings!
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2010.JPG)
+Don't tighten the screws all the way!  Also, I think we'll do the main screws differently.
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2012.JPG)
+Idler Assembly: M5x30mm screw, washer, front mdf, washer, nut, middle mdf, washer, 605rs bearing
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2017.JPG)
+The captive nut!  One of the nut traps is smaller than the other - use whichever fits your nut best.  Note: if you're at this step, the other one is underneath this one... you'll have to dismantle to swap.
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2020.JPG)
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2021.JPG)
 
 14. Build X motor mount
-![All the parts](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1945.JPG)
-![It's a puzzle.  Note that there are two LM8UU bearings in there.  Also, planning to do the screws differently.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2001.JPG)
-![The captive nut!  One of the nut traps is smaller than the other - use whichever fits your nut best.  Note: if you're at this step, the other one is underneath this one... you'll have to dismantle to swap.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2002.JPG)
-![Clamp the nut in place - using a 3/4" screw, and some extra washers - there's no clearance.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2006.JPG)
+All the parts
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1945.JPG)
+It's a puzzle.  Note that there are two LM8UU bearings in there.  Also, planning to do the screws differently.
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2001.JPG)
+The captive nut!  One of the nut traps is smaller than the other - use whichever fits your nut best.  Note: if you're at this step, the other one is underneath this one... you'll have to dismantle to swap.
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2002.JPG)
+Clamp the nut in place - using a 3/4" screw, and some extra washers - there's no clearance.
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2006.JPG)
 
 15. Insert X smooth rods into X motor and idler - put the LM8UU bearings on first!
 <pre>
@@ -133,7 +143,8 @@ The X smooth rods should be free to slide a little bit.
 The first Z rod must be inserted through the TOP of the printer, then GENTLY through the two LM8UUs in the X Idler, and finally into the waiting hole above the Z motor.
 Next insert the other Z smooth rod, making sure to GENTLY line up the LM8UUs and slide the rod through.
 </pre>
-![Clamp the Z rod in place.](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2079.JPG)
+Clamp the Z rod in place.
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2079.JPG)
 
 18. Attach Z threaded rods
 <pre>
