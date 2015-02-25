@@ -91,23 +91,28 @@ Tighten the zip tie as much as you can, and then clip the end off.
 Last step is tightening the screws on the clamps.
 </pre>
 
-12. Build Y bed, attach Y belt
+12. Attach Y belt to the belt mounts, then add the bed.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1933.JPG)
-The two clamp pieces go in the middle.
+The two clamp pieces go in the middle; it's far easier to attach the belts to these first, then just pop the bed on top.  There's a large hole in the base of the printer - it may be easier to tilt the machine onto its back to attach the bed.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_20150221_105921.jpg)
+The zip ties hold the belt's teeth onto its teeth - in a rather small loop, just big enough to get your 6-32 screw through.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_20150221_105925.jpg)
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_20150221_105932.jpg)
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_20150221_110021.jpg)
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_20150221_110027.jpg)
 
 13. Build X Idler
-All the parts!
+All the parts!  One of the nut traps (blackened hexagonal partial-holes) is bigger than the other.  Try both with your M5 nut, and make sure that the one which fits better is at the TOP of your assembly, with the nut trap pointing UP.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2007.JPG)
 The left part goes on top of the middle part.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2008.JPG)
 Don't forget the bearings!
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2010.JPG)
-Don't tighten the screws all the way!  Also, I think we'll do the main screws differently.
+Don't tighten the screws all the way!  Also, these screws are backwards.
+For the inside screws - from the front, it should be screw-> 3 washers -> all MDF parts -> Thin Nylock nut.
+The thin nylock has enough clearance to sit between the frame and the idler without rubbing, and can be adjusted after assembly - my idler here cannot be adjusted.
+
+The outside screws have no clearance issues, so you can just use one nut.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2012.JPG)
 Idler Assembly: M5x30mm screw, washer, front mdf, washer, nut, middle mdf, washer, 605rs bearing
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2017.JPG)
@@ -116,7 +121,7 @@ The captive nut!  One of the nut traps is smaller than the other - use whichever
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2021.JPG)
 
 14. Build X motor mount
-All the parts
+All the parts!  Build this 
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1945.JPG)
 It's a puzzle.  Note that there are two LM8UU bearings in there.  Also, planning to do the screws differently.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2001.JPG)
@@ -128,7 +133,7 @@ Clamp the nut in place - using a 3/4" screw, and some extra washers - there's no
 15. Insert X smooth rods into X motor and idler - put the LM8UU bearings on first!
 <pre>
 Picture needed!
-Two LM8UU on the top rail, two on the bottom.
+Two LM8UU on the top rail, one on the bottom.
 </pre>
 
 16. Build X carriage, attach X belt, attach induction mount, attach extruder mount
