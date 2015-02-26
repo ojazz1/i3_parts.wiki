@@ -13,6 +13,7 @@
 * Shielded terminal crimps
 * Lasercut standoffs
 * M3 & M4 hardware
+* 2 250V 10A fuses
 
 1. Mount the electronics
 Attach the electronics to the left outside panel of your printer, using four M3 screws and the small lasercut standoffs.  Nuts will be on the inside of the printer; no washers anywhere.
@@ -21,6 +22,7 @@ Attach the electronics to the left outside panel of your printer, using four M3 
 The fan is included with your electronics; use m3 screws to mount the fan to the fan holder, and then a single 6-32 screw to attach the fan.
 
 3. Wire up the power switch, attach to PS cover
+First drop a couple of fuses in - the bottom one will be in use, but there's a slot for a spare, too.
 See picture.  You can either solder the internal jumpers or use shielded terminals.
 
 4. Mount power supply
