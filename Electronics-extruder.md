@@ -49,5 +49,10 @@ Feel free to post additional images here, but if you have contributions to the a
 
 We are using the V6 in direct-drive mode, so we need to cut the bowden tube short.  The tube inserts into our extruder about 5mm from the top of the hotend.  Be sure that BOTH ends of the tube are cut perpendicularly and as cleanly as possible - hence the need for a good, sharp Exacto knife.
 
+Also, since we don't have full electronics up yet we'll heat and tighten the hotend later.
+
 # Hotend Mount
-Now that your hotend is assembled and mounted
+1. Now that your hotend is assembled, you need to mount it to the motormount extruder.
+Snap the extruder clamp on, then use three 6-32 screws to mount it into the motormount extruder.  Get all three screws in loosely first, then tighten them each a little at a time.  There should me a 1mm gap between the clamp and extruder - slightly less after tightening.
+
+All done!
