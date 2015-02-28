@@ -38,6 +38,7 @@ Use the 3 M4 screws and 3 lasercut standoffs to mount the power supply to the ri
 6. Run power to the electronics<br>
 You need two 24v and two ground wires; measure the length and route the wire before cutting it!
 Twist the wire ends before inserting into the terminals.  We're using 2-wire power cable, so it'll need two runs of two wires each.  Note that your cables need to pass through the power supply cover.  Positive and negative matter here!
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/re_IMG_2098.JPG)
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/re_IMG_2132.JPG)
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/re_IMG_2135.JPG)
 The terminals are clearly marked.  One line powers the heated bed - the other line powers everything else.
