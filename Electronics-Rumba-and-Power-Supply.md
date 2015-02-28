@@ -21,16 +21,31 @@ Attach the electronics to the left outside panel of your printer, using four M3 
 2. Mount the fan<br>
 The fan is included with your electronics; use m3 screws to mount the fan to the fan holder, and then a single 6-32 screw to attach the fan.
 
-3. Wire up the power switch, attach to PS cover<br>
+3. Wire up the power switch<br>
 First drop a couple of fuses in - the bottom one will be in use, but there's a slot for a spare, too.
-See picture.  You can either solder the internal jumpers or use shielded terminals.
+See picture.  
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/re_IMG_2082.JPG)
+You can either solder the internal jumpers or use shielded terminals.  The switch is a double throw single pole - double throw means two wires switched, single throw means the switch is either on or off.  The switch lights up when on - you can see the lamp wires connected to the switch terminals.  Be sure that your jumpers don't go to the lamp, or it'll be always on!
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/re_IMG_2084.JPG)
 
-4. Mount power supply<br>
+4. Put the fuse into your switch!<br>
+You've got two fuses, one goes in the square box (this is the spare) and the other gets clipped onto the bottom.
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/re_IMG_2087.JPG)
+
+5. Mount power supply<br>
 Use the 3 M4 screws and 3 lasercut standoffs to mount the power supply to the right outside panel.  Screw, panel, standoff, supply.
 
-5. Run power to the electronics<br>
+6. Run power to the electronics<br>
 You need two 24v and two ground wires; measure the length and route the wire before cutting it!
-Twist the wire ends before inserting into the terminals.
+Twist the wire ends before inserting into the terminals.  We're using 2-wire power cable, so it'll need two runs of two wires each.  Note that your cables need to pass through the power supply cover.
 
-6. Attach power supply cover<br>
+7. Attach switch to PS cover<br>
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/re_IMG_2091.JPG)
+
+8. Attach switch to PS cover<br>
+![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/re_IMG_2090.JPG)
+
+9. Attach power supply cover<br>
 Connect the power switch leads to the power supply and slide the power supply shield onto the power supply.  You may need to bend the power supply tabs outwards a bit, and be careful not to pinch any wires.
+
+Done!
