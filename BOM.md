@@ -3,7 +3,7 @@
 | **Screws**|
 |           6-32|   1/2"     |      7     | Y motor, hotend, PS switch | McMaster | $0.85|
 |               | 3/4"       |     50     | frame                  |             |  $9.80      |
-|               |  1 1/4"    |      7     | X car, ext. clamp      |             |     $2.11        |
+|               |  1 1/4"    |      9     | X car, ext. clamp      |             |     $2.71        |
 |               |    1 3/4"  |      8     | X ends                 |             |  $4.95      |
 |           m3  |    10mm    |     30     | motors, z clamp, endstops |            |   $1.28       |
 |               |    20mm    |     15     | lcd, electronics, ext, endstops |             |     $1.28      |
@@ -17,7 +17,7 @@
 |![Metric Screws](https://drive.google.com/file/d/0Bw2Qn_hUac_odE5jSEF1V1VweWM/view?usp=sharing)|
 |**Nuts**|
 |         6-32  | square     |     58     | frame                  |             |   $.95      |
-|               | thin nylock|     14     | X axis                 |             |   $.37      |
+|               | thin nylock|     16     | X axis                 |             |   $.37      |
 |           m3  | hex        |     27     | lcd, elec, tensioner, z clamps, bed| |   $.38      |
 |           m5  | hex        |      9     | idlers, x ends, ext idler|           |   $.19      |
 ||
