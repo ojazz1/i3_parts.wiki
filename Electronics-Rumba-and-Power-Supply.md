@@ -53,5 +53,7 @@ The terminals are clearly marked.  One line powers the heated bed - the other li
 9. Attach power supply cover<br>
 Connect the power switch leads to the power supply and slide the power supply shield onto the power supply.  You may need to bend the power supply tabs outwards a bit, and be careful not to pinch any wires.
 
+10. Check your Voltage!<br>
+These are universal supplies, capable of 220 or 110 volt input.  Check the switch on the side to ensure that it's set for 110V if you're in the US.
 
 Done!
