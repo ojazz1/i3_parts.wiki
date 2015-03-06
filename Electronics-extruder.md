@@ -37,7 +37,7 @@ Use three M3x10mm screws to attach the motor.  Motor wires should be pointing in
 
 # Hotend Assembly
 The official e3d Hotend Documentation contains very good, and up-to-date instructions:<br>
-[e3d V6 documentation](http://wiki.e3d-online.com/wiki/E3D-v6_Documentation)<br><br>
+[e3d V6 documentation](http://wiki.e3d-online.com/wiki/E3D-v6_Assembly)<br><br>
 Tom's Guide (good resource in general) also has a very nice build video:<br>
 [Tom's Guide - e3d V6 assembly](https://www.youtube.com/watch?v=xr02pG58gaU)
 
