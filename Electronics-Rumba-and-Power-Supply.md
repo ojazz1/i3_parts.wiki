@@ -16,9 +16,7 @@
 * 2 250V 10A fuses
 
 1. Mount the electronics<br>
-Attach the electronics to the RIGHT outside panel of your printer, using three M3 screws and the small lasercut standoffs.  Nuts will be on the inside of the printer; no washers anywhere.  Make sure the 110/220 switch on the side of the power supply is set to 110.
-
-The mounting holes for the Rumba are pointy.
+Attach the electronics to the RIGHT outside panel of your printer, using three M3 screws and the small lasercut standoffs.  Nuts will be on the inside of the printer; no washers anywhere.  Make sure the 110/220 switch on the side of the power supply is set to 110. `/br`The mounting holes for the Rumba are pointy.
 
 2. Mount the fan<br>
 The fan is included with your electronics; use m3 screws to mount the fan to the fan holder, and then a single 6-32 screw to attach the fan.
