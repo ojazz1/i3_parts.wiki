@@ -32,10 +32,13 @@ Cut about 2" from the thick cable and strip the shielding to release the wires f
 You've got two fuses, one goes in the square box (this is the spare) and the other gets clipped onto the bottom.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/re_IMG_2087.jpg)
 
-5. Mount power supply<br>
+5. Check your Voltage!<br>
+These are universal supplies, capable of 220 or 110 volt input.  Check the switch on the side to ensure that it's set for 110V if you're in the US.
+
+6. Mount power supply<br>
 Use the 3 M4 screws and 3 lasercut standoffs to mount the power supply to the right outside panel.  Screw, panel, standoff, supply.
 
-6. Run power to the electronics<br>
+7. Run power to the electronics<br>
 You need two 24v and two ground wires; measure the length and route the wire before cutting it!
 Twist the wire ends before inserting into the terminals.  We're using 2-wire power cable, so it'll need two runs of two wires each.  Note that your cables need to pass through the power supply cover.  Positive and negative matter here!
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2098.JPG)
@@ -45,16 +48,14 @@ The terminals are clearly marked.  One line powers the heated bed - the other li
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_2136.JPG)
 You'll use the same wire to power your heated bed later on, you should have about 16 inches leftover.
 
-7. Attach switch to PS cover<br>
+8. Attach switch to PS cover<br>
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/re_IMG_2091.jpg)
 
-8. Attach switch to PS cover<br>
+9. Attach switch to PS cover<br>
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/re_IMG_2090.jpg)
 
-9. Attach power supply cover<br>
+10. Attach power supply cover<br>
 Connect the power switch leads to the power supply and slide the power supply shield onto the power supply.  You may need to bend the power supply tabs outwards a bit, and be careful not to pinch any wires.
 
-10. Check your Voltage!<br>
-These are universal supplies, capable of 220 or 110 volt input.  Check the switch on the side to ensure that it's set for 110V if you're in the US.
 
 Done!
