@@ -16,7 +16,7 @@
 * 2 250V 10A fuses
 
 1. Mount the electronics<br>
-Attach the electronics to the RIGHT outside panel of your printer, using three M3 screws and the small lasercut standoffs.  Nuts will be on the inside of the printer; no washers anywhere.  Make sure the 110/220 switch on the side of the power supply is set to 110. The mounting holes for the Rumba (electroncs) are pointy.
+Attach the electronics to the LEFT outside panel of your printer, using four M3 screws and the small lasercut standoffs.  Nuts will be on the inside of the printer; no washers anywhere.  The mounting holes for the Rumba (electroncs) are pointy.
 
 2. Mount the fan<br>
 The fan is included with your electronics; use m3 screws to mount the fan to the fan holder, and then a single 6-32 screw to attach the fan.
@@ -25,7 +25,7 @@ The fan is included with your electronics; use m3 screws to mount the fan to the
 First drop a couple of fuses in - the bottom one will be in use, but there's a slot for a spare, too.
 See picture.  
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/re_IMG_2082.jpg)
-You can either solder the internal jumpers or use shielded terminals.  The switch is a double throw single pole - double throw means two wires switched, single throw means the switch is either on or off.  The switch lights up when on - you can see the lamp wires connected to the switch terminals.  Be sure that your jumpers don't go to the lamp, or it'll be always on!
+Cut about 2" from the thick cable and strip the shielding to release the wires for the jumper. Strip the ends. Twist copper wires together, counterclockwise. You can either solder the internal jumpers or use shielded terminals.  The switch is a double throw single pole - double throw means two wires switched, single throw means the switch is either on or off.  The switch lights up when on - you can see the lamp wires connected to the switch terminals.  Be sure that your jumpers don't go to the lamp, or it'll be always on!
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/re_IMG_2084.jpg)
 
 4. Put the fuse into your switch!<br>
