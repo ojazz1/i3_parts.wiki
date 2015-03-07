@@ -163,6 +163,8 @@ the motor.
 <pre>
 At this point, your fame is complete, including your X, Y and Z axes of motion.
 Congratulations!  You have a very accurate cartesian robot, although it
-sadly lacks a brain.  We'll add one soon! [Electronics and Power Supply](https://github.com/paenian/i3_parts/wiki/Electronics-Rumba-and-Power-Supply)
+sadly lacks a brain.  We'll add one soon!
 </pre>
+[Electronics and Power Supply](https://github.com/paenian/i3_parts/wiki/Electronics-Rumba-and-Power-Supply)
+
 
