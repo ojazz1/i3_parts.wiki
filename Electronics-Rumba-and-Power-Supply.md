@@ -43,6 +43,7 @@ Twist the wire ends before inserting into the terminals.  We're using 2-wire pow
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/re_IMG_2135.jpg)
 The terminals are clearly marked.  One line powers the heated bed - the other line powers everything else.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/re_IMG_2136.jpg)
+You'll use the same wire to power your heated bed later on, you should have about 16 inches leftover.
 
 7. Attach switch to PS cover<br>
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/re_IMG_2091.jpg)
