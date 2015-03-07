@@ -91,7 +91,7 @@ Tighten the zip tie as much as you can, and then clip the end off.
 Last step is tightening the screws on the clamps.
 </pre>
 
-12. Attach Y belt to the belt mounts, then add the bed.
+12. Attach Y belt to the belt mounts, then add the bed. NEED PHOTO TO SHOW POSITION OF THE BED.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_1933.JPG)
 The two clamp pieces go in the middle; it's far easier to attach the belts to these first, then just pop the bed on top.  There's a large hole in the base of the printer - it may be easier to tilt the machine onto its back to attach the bed.
 ![](https://github.com/paenian/i3_parts/blob/master/bg6_pics/IMG_20150221_105921.jpg)
