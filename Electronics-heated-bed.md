@@ -29,7 +29,7 @@ Solder each leg, then slide the heatshrink over the joint and heat it to attach.
 Tape the thermistor to the bed, leads pointing straight at the power input pads.  Be sure to tape onto the side with the traces, NOT the flat copper side.  Also make sure to spread the legs out, and tape well to prevent shorting the leads.
 <hr>
 #Heatbed Power Wiring
-2. You'll use the same power cord as what's powering your printer - nice thick and flexible 16 gauge wire.  You need enough slack such that your bed can move all the way forwards and backwards - kind of crucial.
+2. You'll use the same power cord as what's powering your printer - nice thick and flexible 16 gauge wire. You don't want the 16 gauge wire to be stripped to the same length (it won't lie flat on board), make the one attached to the "3" copper plate slightly longer. You need enough slack such that your bed can move all the way forwards and backwards - kind of crucial.
 Leave the power wire long for now - you can cut it to length once the bed is mounted.  You should have at least a foot of wire.
 
 3. Solder the power leads on
