@@ -11,10 +11,6 @@
 |           m5  |    30mm    |      6     | idlers, spool          |             |   $.74      |
 |               |    14mm    |      1     | ext. idler             |             |   $.12      |
 |*All screws should be button head, except the M4*|
-|[6-32 Screws](https://github.com/paenian/i3_parts/blob/master/bg6_pics/3D_PrinterBuild_6_Photos/labeled_parts/DSC_6043_Parts_6-32Screws.JPG)|
-|![6-32 Screws](https://github.com/paenian/i3_parts/blob/master/bg6_pics/3D_PrinterBuild_6_Photos/labeled_parts/DSC_6043_Parts_6-32Screws.JPG)|
-|[Metric Screws](https://drive.google.com/file/d/0Bw2Qn_hUac_odE5jSEF1V1VweWM/view?usp=sharing)|
-|![Metric Screws](https://drive.google.com/file/d/0Bw2Qn_hUac_odE5jSEF1V1VweWM/view?usp=sharing)|
 |**Nuts**|
 |         6-32  | square     |     58     | frame                  |             |   $.95      |
 |               | thin nylock|     16     | X axis                 |             |   $.37      |
