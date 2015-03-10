@@ -45,7 +45,7 @@ We use PET tape because it has a high-temperature silicone adhesive which won't 
 <hr>
 
 5. Mount the bed!
-Using four m3x20mm screws and 4 lasercut standoffs mount the bed.  Your wires will be on the left, pointing towards the front of the bed.<br><br>
+Using four m3x20mm screws and 4 small lasercut standoffs mount the bed.  Your wires will be on the left, pointing towards the front of the bed.<br><br>
 Three screws go in the corners, and the 4th is attached right by the wires.
 
 6. Zip tie the wires to the bed
