@@ -15,5 +15,5 @@ We'll be using the stock Marlin firmware, hosted in Github:
 Scroll down and on the right click either "Clone in Desktop" OR "Download ZIP"
 If you Clone in Desktop you need to make a GitHub account and download GitHub. The benefit of Cloning in Desktop is that it allows you to make changes to the code and improve it in the future.
 
-After you download the Marlin firmware, you need to open up the Arduino file called "Configuration.h". Paul made a different Configuration.h file for our printer that you can find through the link below. Either download, copy and paste this code into your current Configuration.h file, or go through your file line by line and change it to look like Paul's Configuration.h file.
+After you download the Marlin firmware, you need to open up the Arduino file called "Configuration.h". Paul made a different Configuration.h file specifically for our printer that you can find through the link below. Either download, copy and paste this code into your current Configuration.h file, or go through your file line by line and change it to look like Paul's Configuration.h file.
 https://github.com/paenian/i3_parts/blob/master/Configuration.h
