@@ -12,4 +12,5 @@ There's a picture on Wikipedia.<br><br>
 We'll be using the stock Marlin firmware, hosted in Github:
 [https://github.com/MarlinFirmware/Marlin](https://github.com/MarlinFirmware/Marlin)
 
-Scroll down and on the right click either "Clone in Desktop" OR "Download ZIP file"
+Scroll down and on the right click either "Clone in Desktop" OR "Download ZIP"
+If you Clone in Desktop you need to make a GitHub account and download GitHub. The benefit of Cloning in Desktop is that it allows you to make changes to the code and improve it in the future.
