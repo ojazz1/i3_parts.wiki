@@ -11,3 +11,5 @@ There's a picture on Wikipedia.<br><br>
 #Firmware
 We'll be using the stock Marlin firmware, hosted in Github:
 [https://github.com/MarlinFirmware/Marlin](https://github.com/MarlinFirmware/Marlin)
+
+Scroll down and on the right click either "Clone in Desktop" OR "Download ZIP file"
