@@ -3,6 +3,11 @@ The electronics we are using are based around the Arduino 2560-R3 microcontrolle
 Follow the Arduino installation instructions for your preferred operating system.<br>
 [http://www.arduino.cc/](http://www.arduino.cc/)
 <hr>
+#Driver
+Windows needs a Rumba driver, found here:
+[Rumba page on RepRapWiki](http://reprap.org/wiki/RUMBA)
+All other operating systems have the driver built in.
+<hr>
 #Connector
 You'll also need a USB A to Mini B cable; it's not your cell phone charger, but it is used in a lot of digital cameras.  It's your usual computer-side connector on one end, and a small, little hat-type thing on the other.
 ![](http://en.wikipedia.org/wiki/USB#Mini_and_micro_connectors)
