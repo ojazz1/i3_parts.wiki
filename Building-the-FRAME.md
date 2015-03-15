@@ -5,6 +5,7 @@ The frame goes together much like a puzzle; if you assemble it out-of-order, it 
 * Small crescent wrench, or just a pair of pliers.
 * Flush cutters to trim zip ties
 * Tweezers - I like offset tweezers, and you'll use 'em when running the printer too, although probably not strictly necessary.
+*Level- for smooth rods attached to x-carriage
 
 ## Parts you will need:
 * Lasercut Frame
@@ -157,7 +158,7 @@ Screw the rods in from the top, until the X ends are supported by them.
 The rods should be resting on top of the motor shaft.
 Next use the 4 z couplers - two per side - to clamp the threaded rod to
 the motor. 
-IMPORTANT: You need to take a small level and make sure that the z carriages attached to the threaded rods are level (or the horizontal bars across the printer), otherwise your extruder nozzle will grind into your bed as it moves left and right.
+IMPORTANT: You need to take a small level and make sure that the z carriages attached to the threaded rods are level (or the horizontal smooth bars across the printer), otherwise your extruder nozzle will grind into your bed as it moves left and right.
 </pre>
 
 19.  All done for now!
