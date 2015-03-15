@@ -156,7 +156,8 @@ Clamp the Z rod in place.
 Screw the rods in from the top, until the X ends are supported by them.
 The rods should be resting on top of the motor shaft.
 Next use the 4 z couplers - two per side - to clamp the threaded rod to
-the motor.
+the motor. 
+IMPORTANT: You need to take a small level and make sure that the z carriages attached to the threaded rods are level (or the horizontal bars across the printer), otherwise your extruder nozzle will grind into your bed as it moves left and right.
 </pre>
 
 19.  All done for now!
