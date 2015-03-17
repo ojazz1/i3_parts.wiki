@@ -27,3 +27,6 @@ Make sure your Connfiguration.h file compiles (click on the verify button at the
 
 Plug in USB cord to connect laptop to RUMBA board. Upload the code (arrow button at top left of Arduino environment). 
 
+Go to pronterface
+http://www.pronterface.com/
+Scroll down to where it says "Download". Click "Windows & OSX binaries" if you have Windows
