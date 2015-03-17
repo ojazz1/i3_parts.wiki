@@ -22,3 +22,8 @@ If you Clone in Desktop you need to make a GitHub account and download GitHub. T
 
 After you download the Marlin firmware, you need to open up the Arduino file called "Configuration.h". Paul made a different Configuration.h file specifically for our printer that you can find through the link below. Either download, copy and paste this code into your current Configuration.h file, or go through your file line by line and change it to look like Paul's Configuration.h file.
 https://github.com/paenian/i3_parts/blob/master/Configuration.h
+
+Make sure your Connfiguration.h file compiles (click on the verify button at the top left, its a check mark). You may have to uncomment the #define DISPLAY_CHARSET_HD44780_JAPAN line of code.
+
+Plug in USB cord to connect laptop to RUMBA board. Upload the code (arrow button at top left of Arduino environment). 
+
