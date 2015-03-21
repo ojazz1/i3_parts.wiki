@@ -43,3 +43,5 @@ All the commands that your printer understands are listed on the Marlin github:
 
 Try sending M119 - output endstop status.  This will list which endstops are triggered.
 Hold down a switch and send M119 again - is it triggering?
+
+Go ahead and play around, testing your endstops and motion.
