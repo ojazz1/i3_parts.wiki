@@ -26,7 +26,20 @@ https://github.com/paenian/i3_parts/blob/master/Configuration.h
 Make sure your Connfiguration.h file compiles (click on the verify button at the top left, its a check mark). You may have to uncomment the #define DISPLAY_CHARSET_HD44780_JAPAN line of code.
 
 Plug in USB cord to connect laptop to RUMBA board. Upload the code (arrow button at top left of Arduino environment). 
+<hr>
+
+#Host Software
+The host connects your computer to your printer; it allows you to control everything, and print.  Once your printer is tuned, you can print directly from SD, but for now it's nice to home from a laptop.
 
 Go to pronterface
 http://www.pronterface.com/
 Scroll down to where it says "Download". Click "Windows & OSX binaries" if you have Windows
+
+#Connecting
+Your printers are configured to connect at 115200 bps - so set pronterface to that.  The right pane shows you printer communication, and lets you send raw gcode to the printer.
+
+All the commands that your printer understands are listed on the Marlin github:
+[Gcodes!](https://github.com/MarlinFirmware/Marlin/blob/Development/Documentation/GCodes.md)
+
+Try sending M119 - output endstop status.  This will list which endstops are triggered.
+Hold down a switch and send M119 again - is it triggering?
