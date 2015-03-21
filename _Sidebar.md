@@ -6,3 +6,5 @@
 6. [[Electronics/heated bed]]<br>
 7. [[Electronics/Endstops]]<br>
 8. [[Uploading Firmware]]<br>
+9. [[Calibrating Z]]<br>
+10.[[First Print]]<br>
