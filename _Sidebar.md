@@ -7,4 +7,4 @@
 7. [[Electronics/Endstops]]<br>
 8. [[Uploading Firmware]]<br>
 9. [[Calibrating Z]]<br>
-10.[[First Print]]<br>
+10. [[First Print]]<br>
