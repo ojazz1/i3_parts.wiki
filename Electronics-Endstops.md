@@ -1,5 +1,5 @@
 # Tools Required
-* Soldering Iron - any cheap iron will do, but if you want my recommendation, buy something with a digital temperature readout.  You won't need it here, but you could use it to replace components on your RUMBA or in your power supply, even.
+* Soldering Iron - any cheap iron will do, but if you want my recommendation, buy something with a digital temperature readout.  If you won't need it here, but you could use it to replace components on your RUMBA or in your power supply, even.
 * Phillips screwdriver
 * Flush cutters
 * Scissors/exacto
